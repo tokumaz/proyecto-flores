@@ -1,0 +1,26 @@
+h1{
+   background: #03ff8d;
+background: linear-gradient(90deg, rgba(3, 255, 141, 1) 0%, rgba(9, 9, 121, 1) 35%, rgba(0, 212, 255, 1) 100%);
+    font-family: sans-serif;
+    color: aliceblue;
+}
+p {
+    background: #03ff8d;
+background: linear-gradient(90deg, rgba(3, 255, 141, 1) 0%, rgba(9, 9, 121, 1) 35%, rgba(0, 212, 255, 1) 100%);
+    font-family: sans-serif;
+    color: aliceblue;
+}
+li {
+    background: #03ff8d;
+background: linear-gradient(90deg, rgba(3, 255, 141, 1) 0%, rgba(9, 9, 121, 1) 35%, rgba(0, 212, 255, 1) 100%);
+    font-family: sans-serif;
+    color: aliceblue;
+}
+ol{
+   background: #03ff8d;
+background: linear-gradient(90deg, rgba(3, 255, 141, 1) 0%, rgba(9, 9, 121, 1) 35%, rgba(0, 212, 255, 1) 100%);
+}
+body{
+    background: #5df511;
+background: linear-gradient(90deg, rgba(93, 245, 17, 1) 0%, rgba(9, 9, 121, 1) 35%, rgba(0, 212, 255, 1) 100%);
+}

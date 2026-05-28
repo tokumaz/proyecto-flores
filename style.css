@@ -1,0 +1,30 @@
+body {
+    background: #db3535;
+    background: linear-gradient(90deg, rgba(219, 53, 53, 1) 0%, rgba(95, 91, 140, 1) 50%, rgba(24, 98, 217, 1) 100%);
+}
+
+h1 {
+    color: aliceblue;
+    text-align: center;
+}
+
+p {
+    color: rgba(95, 91, 140, 1) 50%;
+    text-align: center;
+}
+
+a,
+h2 {
+    color: aliceblue;
+    text-align: center;
+}
+h3{
+color: aliceblue;
+    text-align: center;
+}
+img{
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    width: 50%;
+}
